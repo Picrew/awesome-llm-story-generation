@@ -2,7 +2,7 @@
 
 A curated list of story/novel/script generation research in the LLM era (2022-present), organized by method with strict link verification.
 
-- Total entries: **302**
+- Total entries: **303**
 - Categories: **10**
 - Last verified: **2026-10-08**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -40,7 +40,7 @@ A curated list of story/novel/script generation research in the LLM era (2022-pr
 | Refinement / Self-Critique / Iterative Editing | 18 |
 | Evaluation / Benchmarks / Metrics | 79 |
 | Datasets / Surveys / Resources | 32 |
-| Open-source Projects (No Paper Required) | 10 |
+| Open-source Projects (No Paper Required) | 11 |
 
 ## Papers and Projects
 
@@ -399,6 +399,7 @@ Note: `Project` stores project/demo links; `Code` stores verified GitHub reposit
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FireRed-OpenStoryline | GitHub 2026 (Open-source repository) | 2026-01 | - | [Project](https://github.com/FireRedTeam/FireRed-OpenStoryline) | [Code](https://github.com/FireRedTeam/FireRed-OpenStoryline) | - | tooling, open-source |
 | ReasoningNCP (Official Repository) | GitHub 2025 (Open-source repository) | 2025-03 | [arXiv](https://arxiv.org/abs/2503.22828) | [Project](https://github.com/Alex-Gurung/ReasoningNCP) | [Code](https://github.com/Alex-Gurung/ReasoningNCP) | - | tooling, open-source |
+| AI-Novel-Writing-Assistant | GitHub 2025 (Open-source repository) | 2025-02 | - | [Project](https://biznovelstudio.com) | [Code](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) | - | tooling, open-source |
 | SEED-Story (Official Repository) | GitHub 2024 (Open-source repository) | 2024-07 | [arXiv](https://arxiv.org/abs/2407.08683) | [Project](https://github.com/TencentARC/SEED-Story) | [Code](https://github.com/TencentARC/SEED-Story) | - | tooling, open-source |
 | IBSEN (Official Repository) | GitHub 2024 (Open-source repository) | 2024-07 | [arXiv](https://arxiv.org/abs/2407.01093) | [Project](https://github.com/OpenDFM/ibsen) | [Code](https://github.com/OpenDFM/ibsen) | - | tooling, open-source |
 | RENarGen (Official Repository) | GitHub 2024 (Open-source repository) | 2024-04 | [arXiv](https://arxiv.org/abs/2404.00829) | [Project](https://github.com/adbrei/RENarGen) | [Code](https://github.com/adbrei/RENarGen) | - | tooling, open-source |
