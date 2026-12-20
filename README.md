@@ -209,6 +209,7 @@ Note: `Project` stores project/demo links; `Code` stores verified GitHub reposit
 | With Greater Text Comes Greater Necessity: Inference-Time Training Helps Long Text Generation | COLM 2024 (Conference on Language Modeling) | 2024-01 | [arXiv](https://arxiv.org/abs/2401.11504) | - | - | ![citation](https://img.shields.io/badge/citation-20-0A66C2) | long-context, coherence |
 | LongAlign: A Recipe for Long Context Alignment of Large Language Models | ArXiv 2024 (arXiv preprint) | 2024-01 | [arXiv](https://arxiv.org/abs/2401.18058) | - | [Code](https://github.com/THUDM/LongAlign) | - | long-context, coherence |
 | RecurrentGPT: Interactive Generation of (Arbitrarily) Long Text | ArXiv 2023 (arXiv preprint) | 2023-05 | [arXiv](https://arxiv.org/abs/2305.13304) | [Project](https://github.com/aiwaves-cn/RecurrentGPT) | [Code](https://github.com/aiwaves-cn/RecurrentGPT) | ![citation](https://img.shields.io/badge/citation-64-0A66C2) | long-context, interactive |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - | - | Productivity |
 
 <a id="consistency-controllability"></a>
 ### Consistency / Controllability / Constraint Following
